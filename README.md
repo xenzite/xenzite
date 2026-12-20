@@ -13,7 +13,7 @@
 **Crafting premium digital experiences — where engineering precision meets refined design.**
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-Visit-6D28D9?style=flat-square&labelColor=0B0614&logo=vercel&logoColor=EDE9FE)](https://rifat-xenzite.vercel.app)
-[![Email](https://img.shields.io/badge/EMAIL-Contact-6D28D9?style=flat-square&labelColor=0B0614&logo=gmail&logoColor=EDE9FE)](mailto:manjorulrifat@gmail.com)
+[![Email](https://img.shields.io/badge/EMAIL-xenzite%40outlook.com-6D28D9?style=flat-square&labelColor=0B0614)](mailto:xenzite@outlook.com)
 [![Sponsor](https://img.shields.io/badge/SPONSOR-Support-6D28D9?style=flat-square&labelColor=0B0614&logo=githubsponsors&logoColor=EDE9FE)](https://github.com/sponsors/xenzite)
 [![Profile Views](https://komarev.com/ghpvc/?username=xenzite&label=PROFILE%20VIEWS&color=6D28D9&style=flat-square)](https://github.com/xenzite)
 
@@ -23,14 +23,14 @@
 
 ## About
 
-I am **Manjorul Islam Rifat** — known online as **Xenzite** — a software developer from **Bangladesh**, currently studying **Computer Science & Engineering** at **Daffodil International University**.
+I am **Manjorul Islam Rifat** — known online as **Xenzite** (`@xenzite`) — a software developer from **Bangladesh** with a background in **Computer Science & Engineering**.
 
 I build modern, scalable web applications with a focus on clean architecture, polished interfaces, and thoughtful user experience. My work spans frontend, backend, mobile, databases, and cloud — always with the same standard: **software that feels as good as it performs.**
 
 - **Focus** — Full-stack web development, UI engineering, and scalable systems
 - **Currently exploring** — AI-powered applications, system design, and cloud architecture
 - **Open to** — Collaborations, open-source contributions, and ambitious product ideas
-- **Contact** — [manjorulrifat@gmail.com](mailto:manjorulrifat@gmail.com)
+- **Contact** — [xenzite@outlook.com](mailto:xenzite@outlook.com)
 
 <div align="center">
 
@@ -116,16 +116,16 @@ I build modern, scalable web applications with a focus on clean architecture, po
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0B0614?style=flat-square&logo=linkedin&logoColor=C4B5FD)](https://linkedin.com/in/manjorul-islam-rifat)
-[![Twitter](https://img.shields.io/badge/Twitter-0B0614?style=flat-square&logo=twitter&logoColor=C4B5FD)](https://twitter.com/itsxenzite)
-[![Instagram](https://img.shields.io/badge/Instagram-0B0614?style=flat-square&logo=instagram&logoColor=C4B5FD)](https://instagram.com/itsxenzite)
-[![Facebook](https://img.shields.io/badge/Facebook-0B0614?style=flat-square&logo=facebook&logoColor=C4B5FD)](https://facebook.com/itsxenzite)
-[![YouTube](https://img.shields.io/badge/YouTube-0B0614?style=flat-square&logo=youtube&logoColor=C4B5FD)](https://youtube.com/@itsxenzite)
-[![Discord](https://img.shields.io/badge/Discord-0B0614?style=flat-square&logo=discord&logoColor=C4B5FD)](https://discord.com/users/itsxenzite)
-[![Telegram](https://img.shields.io/badge/Telegram-0B0614?style=flat-square&logo=telegram&logoColor=C4B5FD)](https://t.me/itsxenzite)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-0B0614?style=flat-square&logo=whatsapp&logoColor=C4B5FD)](https://wa.me/itsxenzite)
-[![Medium](https://img.shields.io/badge/Medium-0B0614?style=flat-square&logo=medium&logoColor=C4B5FD)](https://medium.com/@itsxenzite)
-[![Dev.to](https://img.shields.io/badge/Dev.to-0B0614?style=flat-square&logo=devdotto&logoColor=C4B5FD)](https://dev.to/itsxenzite)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0B0614?style=flat-square&logo=linkedin&logoColor=C4B5FD)](https://linkedin.com/in/xenzite)
+[![Twitter](https://img.shields.io/badge/Twitter-0B0614?style=flat-square&logo=twitter&logoColor=C4B5FD)](https://twitter.com/xenzite)
+[![Instagram](https://img.shields.io/badge/Instagram-0B0614?style=flat-square&logo=instagram&logoColor=C4B5FD)](https://instagram.com/xenzite)
+[![Facebook](https://img.shields.io/badge/Facebook-0B0614?style=flat-square&logo=facebook&logoColor=C4B5FD)](https://facebook.com/xenzite)
+[![YouTube](https://img.shields.io/badge/YouTube-0B0614?style=flat-square&logo=youtube&logoColor=C4B5FD)](https://youtube.com/@xenzite)
+[![Discord](https://img.shields.io/badge/Discord-0B0614?style=flat-square&logo=discord&logoColor=C4B5FD)](https://discord.com/users/xenzite)
+[![Telegram](https://img.shields.io/badge/Telegram-0B0614?style=flat-square&logo=telegram&logoColor=C4B5FD)](https://t.me/xenzite)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-0B0614?style=flat-square&logo=whatsapp&logoColor=C4B5FD)](https://wa.me/xenzite)
+[![Medium](https://img.shields.io/badge/Medium-0B0614?style=flat-square&logo=medium&logoColor=C4B5FD)](https://medium.com/@xenzite)
+[![Dev.to](https://img.shields.io/badge/Dev.to-0B0614?style=flat-square&logo=devdotto&logoColor=C4B5FD)](https://dev.to/xenzite)
 
 </div>
 
@@ -137,10 +137,10 @@ I build modern, scalable web applications with a focus on clean architecture, po
 
 [![Trophies](https://github-profile-trophy.vercel.app/?username=xenzite&theme=onedark&no-frame=true&no-bg=true&column=4&margin-w=15&margin-h=15)](https://github.com/ryo-ma/github-profile-trophy)
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=xenzite&show_icons=true&bg_color=0B0614&title_color=D8C7A3&text_color=C4B5FD&icon_color=8B5CF6&border_color=3B1470&hide_border=false" alt="GitHub Stats" />
-<img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=xenzite&background=0B0614&border=3B1470&stroke=3B1470&ring=8B5CF6&fire=D8C7A3&currStreakLabel=D8C7A3&currStreakNum=F5F0FF&sideLabels=C4B5FD&sideNums=F5F0FF&dates=A78BFA" alt="GitHub Streak" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=xenzite&show_icons=true&bg_color=00000000&title_color=7C3AED&text_color=8B5CF6&icon_color=7C3AED&hide_border=true" alt="GitHub Stats" />
+<img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=xenzite&background=00000000&border=00000000&hide_border=true&stroke=8B5CF6&ring=7C3AED&fire=C9A86A&currStreakLabel=7C3AED&currStreakNum=8B5CF6&sideLabels=7C3AED&sideNums=8B5CF6&dates=8B5CF6" alt="GitHub Streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=xenzite&bg_color=0B0614&color=C4B5FD&line=8B5CF6&point=D8C7A3&area=true&hide_border=true" alt="Contribution Graph" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=xenzite&bg_color=00000000&color=7C3AED&line=8B5CF6&point=C9A86A&area=true&hide_border=true" alt="Contribution Graph" width="100%" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xenzite/xenzite/output/github-contribution-grid-snake-dark.svg" />

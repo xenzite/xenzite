@@ -1,15 +1,19 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Manjorul%20Islam%20Rifat&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Turning%20wild%20ideas%20into%20code%2C%20one%20commit%20at%20a%20time&descAlignY=58&descSize=16" alt="Manjorul Islam Rifat" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,50:8B5CF6,100:06B6D4&height=240&section=header&text=Manjorul%20Islam%20Rifat&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Turning%20wild%20ideas%20into%20code%2C%20one%20commit%20at%20a%20time&descAlignY=56&descSize=16" alt="Manjorul Islam Rifat" width="100%" />
+
+<img src="https://skillicons.dev/icons?i=py,js,ts,java,c,cpp,cs,go,rust,php,ruby,swift,kotlin,dart,html,css,bash&perline=17" alt="All programming languages" />
+
+**Python · JavaScript · TypeScript · Java · C · C++ · C# · Go · Rust · PHP · Ruby · Swift · Kotlin · Dart · HTML5 · CSS3 · SQL · Bash**
 
 <a href="https://github.com/xenzite">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=620&lines=Software+Developer;Open+Source+Enthusiast;Turning+Ideas+Into+Products;Always+Learning%2C+Always+Building" alt="Typing headline" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=8B5CF6&center=true&vCenter=true&width=620&lines=Software+Developer;Open+Source+Enthusiast;Turning+Ideas+Into+Products;Always+Learning%2C+Always+Building" alt="Typing headline" />
 </a>
 
 <p>
   <a href="https://github.com/xenzite"><img src="https://img.shields.io/github/followers/xenzite?label=Follow&style=for-the-badge&logo=github&color=181717" alt="GitHub followers" /></a>
   <a href="mailto:xenzite@outlook.com"><img src="https://img.shields.io/badge/Email-xenzite%40outlook.com-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=xenzite&label=Profile%20views&color=58A6FF&style=for-the-badge" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=xenzite&label=Profile%20views&color=8B5CF6&style=for-the-badge" alt="Profile views" />
 </p>
 
 </div>
@@ -110,6 +114,6 @@ I enjoy exploring new technologies, building practical software, and continuousl
 
 *Let's build something amazing together.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="Footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:8B5CF6,100:6366F1&height=120&section=footer" alt="Footer" width="100%" />
 
 </div>

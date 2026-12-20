@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Xenzite 👋</h1>
+<h1 align="center">Hi, I'm Manjorul Islam Rifat 👋</h1>
 
 <h3 align="center">Turning wild ideas into code, one commit at a time</h3>
 
@@ -18,7 +18,42 @@ Turning wild ideas into code, one commit at a time. I enjoy exploring new techno
 - 🌱 I'm currently learning new tools and technologies
 - 👯 I'm looking to collaborate on interesting open-source projects
 - 💬 Ask me about software development and turning ideas into products
-- 📫 How to reach me: [mahinshafiq@gmail.com](mailto:mahinshafiq@gmail.com)
+
+---
+
+### Skills & Languages
+
+**Programming Languages**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,js,ts,java,c,cpp,cs,go,rust,php,ruby,swift,kotlin,dart,html,css,bash" alt="Programming languages" />
+</p>
+
+Python · JavaScript · TypeScript · Java · C · C++ · C# · Go · Rust · PHP · Ruby · Swift · Kotlin · Dart · HTML5 · CSS3 · SQL · Bash
+
+**Frameworks & Libraries**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,angular,nodejs,express,django,flask,spring,laravel,flutter,tailwind,bootstrap,jquery" alt="Frameworks and libraries" />
+</p>
+
+React · Next.js · Vue.js · Angular · Node.js · Express · Django · Flask · Spring · Laravel · Flutter · React Native · Tailwind CSS · Bootstrap · jQuery
+
+**Databases & Cloud**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,firebase,supabase,aws,gcp,azure" alt="Databases and cloud" />
+</p>
+
+MySQL · PostgreSQL · MongoDB · Redis · SQLite · Firebase · Supabase · AWS · Google Cloud · Azure
+
+**Tools & Platforms**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,docker,kubernetes,linux,vscode,figma,postman,npm,yarn,webpack,vite" alt="Tools and platforms" />
+</p>
+
+Git · GitHub · Docker · Kubernetes · Linux · VS Code · Figma · Postman · npm · Yarn · Webpack · Vite · REST APIs · GraphQL
 
 ---
 
@@ -43,13 +78,13 @@ All social handles: **@xenzite**
 ### GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=xenzite&show_icons=true&theme=github_dark&hide_border=true" alt="Xenzite's GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=xenzite&show_icons=true&theme=github_dark&hide_border=true" alt="Manjorul Islam Rifat's GitHub stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=xenzite&theme=github-dark-blue&hide_border=true" alt="Xenzite's GitHub streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=xenzite&theme=github-dark-blue&hide_border=true" alt="Manjorul Islam Rifat's GitHub streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=xenzite&show_icons=true&locale=en&layout=compact&theme=github_dark&hide_border=true" alt="Xenzite's top languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=xenzite&show_icons=true&locale=en&layout=compact&theme=github_dark&hide_border=true" alt="Manjorul Islam Rifat's top languages" />
 </p>

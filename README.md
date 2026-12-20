@@ -1,91 +1,115 @@
-<h1 align="center">Hi, I'm Manjorul Islam Rifat 👋</h1>
+<div align="center">
 
-<h3 align="center">Turning wild ideas into code, one commit at a time</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Manjorul%20Islam%20Rifat&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Turning%20wild%20ideas%20into%20code%2C%20one%20commit%20at%20a%20time&descAlignY=58&descSize=16" alt="Manjorul Islam Rifat" width="100%" />
 
-<p align="center">
-  <a href="https://github.com/xenzite">
-    <img src="https://img.shields.io/github/followers/xenzite?label=Follow&style=social" alt="GitHub followers" />
-  </a>
+<a href="https://github.com/xenzite">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=620&lines=Software+Developer;Open+Source+Enthusiast;Turning+Ideas+Into+Products;Always+Learning%2C+Always+Building" alt="Typing headline" />
+</a>
+
+<p>
+  <a href="https://github.com/xenzite"><img src="https://img.shields.io/github/followers/xenzite?label=Follow&style=for-the-badge&logo=github&color=181717" alt="GitHub followers" /></a>
+  <a href="mailto:xenzite@outlook.com"><img src="https://img.shields.io/badge/Email-xenzite%40outlook.com-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=xenzite&label=Profile%20views&color=58A6FF&style=for-the-badge" alt="Profile views" />
 </p>
+
+</div>
 
 ---
 
-### About Me
+## 👨‍💻 About Me
 
-Turning wild ideas into code, one commit at a time. I enjoy exploring new technologies, building practical software, and continuously improving through hands-on projects and collaboration.
+> Turning wild ideas into code, one commit at a time.
 
-- 🔭 I'm currently working on building and refining software projects
-- 🌱 I'm currently learning new tools and technologies
-- 👯 I'm looking to collaborate on interesting open-source projects
-- 💬 Ask me about software development and turning ideas into products
-- 📫 How to reach me: [xenzite@outlook.com](mailto:xenzite@outlook.com)
+I enjoy exploring new technologies, building practical software, and continuously improving through hands-on projects and collaboration. I care about clean code, thoughtful design, and products that solve real problems.
 
----
-
-### Skills & Languages
-
-**Programming Languages**
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=py,js,ts,java,c,cpp,cs,go,rust,php,ruby,swift,kotlin,dart,html,css,bash" alt="Programming languages" />
-</p>
-
-Python · JavaScript · TypeScript · Java · C · C++ · C# · Go · Rust · PHP · Ruby · Swift · Kotlin · Dart · HTML5 · CSS3 · SQL · Bash
-
-**Frameworks & Libraries**
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,angular,nodejs,express,django,flask,spring,laravel,flutter,tailwind,bootstrap,jquery" alt="Frameworks and libraries" />
-</p>
-
-React · Next.js · Vue.js · Angular · Node.js · Express · Django · Flask · Spring · Laravel · Flutter · React Native · Tailwind CSS · Bootstrap · jQuery
-
-**Databases & Cloud**
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,firebase,supabase,aws,gcp,azure" alt="Databases and cloud" />
-</p>
-
-MySQL · PostgreSQL · MongoDB · Redis · SQLite · Firebase · Supabase · AWS · Google Cloud · Azure
-
-**Tools & Platforms**
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,docker,kubernetes,linux,vscode,figma,postman,npm,yarn,webpack,vite" alt="Tools and platforms" />
-</p>
-
-Git · GitHub · Docker · Kubernetes · Linux · VS Code · Figma · Postman · npm · Yarn · Webpack · Vite · REST APIs · GraphQL
+- 🔭 **Currently working on:** building and refining software projects
+- 🌱 **Currently learning:** new tools, frameworks, and technologies
+- 👯 **Looking to collaborate on:** interesting open-source projects
+- 💬 **Ask me about:** software development and turning ideas into products
+- 📫 **Reach me at:** [xenzite@outlook.com](mailto:xenzite@outlook.com)
+- ⚡ **Fun fact:** Every great product starts as a wild idea
 
 ---
 
-### Connect With Me
+## 🛠️ Skills & Languages
 
-<p align="left">
-  <a href="https://github.com/xenzite" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="GitHub" height="30" width="40" /></a>
-  <a href="https://www.linkedin.com/in/xenzite" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
-  <a href="https://x.com/xenzite" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="X (Twitter)" height="30" width="40" /></a>
-  <a href="https://www.instagram.com/xenzite" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" width="40" /></a>
-  <a href="https://www.facebook.com/xenzite" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="Facebook" height="30" width="40" /></a>
-  <a href="https://www.youtube.com/@xenzite" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="YouTube" height="30" width="40" /></a>
-  <a href="https://dev.to/xenzite" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="DEV" height="30" width="40" /></a>
-  <a href="https://medium.com/@xenzite" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="Medium" height="30" width="40" /></a>
-  <a href="https://codepen.io/xenzite" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="CodePen" height="30" width="40" /></a>
-</p>
+<div align="center">
 
-All social handles: **@xenzite**
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=py,js,ts,java,c,cpp,cs,go,rust,php&perline=10" alt="Programming languages" />
+
+<img src="https://skillicons.dev/icons?i=ruby,swift,kotlin,dart,html,css,bash&perline=10" alt="More programming languages" />
+
+**Python · JavaScript · TypeScript · Java · C · C++ · C# · Go · Rust · PHP · Ruby · Swift · Kotlin · Dart · HTML5 · CSS3 · SQL · Bash**
+
+### Frameworks & Libraries
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,vue,angular,nodejs,express,django,flask,spring,laravel&perline=10" alt="Frameworks" />
+
+<img src="https://skillicons.dev/icons?i=flutter,tailwind,bootstrap,jquery&perline=10" alt="More frameworks" />
+
+**React · Next.js · Vue.js · Angular · Node.js · Express · Django · Flask · Spring · Laravel · Flutter · React Native · Tailwind CSS · Bootstrap · jQuery**
+
+### Databases & Cloud
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,firebase,supabase,aws,gcp,azure&perline=10" alt="Databases and cloud" />
+
+**MySQL · PostgreSQL · MongoDB · Redis · SQLite · Firebase · Supabase · AWS · Google Cloud · Azure**
+
+### Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,kubernetes,linux,vscode,figma,postman,npm,yarn&perline=10" alt="Tools" />
+
+<img src="https://skillicons.dev/icons?i=webpack,vite&perline=10" alt="More tools" />
+
+**Git · GitHub · Docker · Kubernetes · Linux · VS Code · Figma · Postman · npm · Yarn · Webpack · Vite · REST APIs · GraphQL**
+
+</div>
 
 ---
 
-### GitHub Stats
+## 🌐 Connect With Me
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=xenzite&show_icons=true&theme=github_dark&hide_border=true" alt="Manjorul Islam Rifat's GitHub stats" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=xenzite&theme=github-dark-blue&hide_border=true" alt="Manjorul Islam Rifat's GitHub streak" />
-</p>
+<a href="https://github.com/xenzite"><img src="https://img.shields.io/badge/GitHub-xenzite-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/xenzite"><img src="https://img.shields.io/badge/LinkedIn-xenzite-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://x.com/xenzite"><img src="https://img.shields.io/badge/X-xenzite-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+<a href="https://www.instagram.com/xenzite"><img src="https://img.shields.io/badge/Instagram-xenzite-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://www.facebook.com/xenzite"><img src="https://img.shields.io/badge/Facebook-xenzite-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+<a href="https://www.youtube.com/@xenzite"><img src="https://img.shields.io/badge/YouTube-%40xenzite-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+<a href="https://dev.to/xenzite"><img src="https://img.shields.io/badge/DEV-xenzite-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="DEV" /></a>
+<a href="https://medium.com/@xenzite"><img src="https://img.shields.io/badge/Medium-%40xenzite-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+<a href="https://codepen.io/xenzite"><img src="https://img.shields.io/badge/CodePen-xenzite-000000?style=for-the-badge&logo=codepen&logoColor=white" alt="CodePen" /></a>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=xenzite&show_icons=true&locale=en&layout=compact&theme=github_dark&hide_border=true" alt="Manjorul Islam Rifat's top languages" />
-</p>
+**All social handles: @xenzite**
+
+</div>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=xenzite&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="Manjorul Islam Rifat's GitHub stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs?username=xenzite&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=xenzite&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=xenzite&theme=github-compact&hide_border=true&area=true" alt="Contribution activity graph" width="100%" />
+
+</div>
+
+---
+
+<div align="center">
+
+### ✨ Thanks for visiting my profile!
+
+*Let's build something amazing together.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="Footer" width="100%" />
+
+</div>

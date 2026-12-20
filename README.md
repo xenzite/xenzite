@@ -135,7 +135,7 @@ As a hobby, I build small web projects and experiments, exploring frontend, back
 
 <div align="center">
 
-[![Trophies](https://github-profile-trophy.vercel.app/?username=xenzite&theme=onedark&no-frame=true&no-bg=true&column=4&margin-w=15&margin-h=15)](https://github.com/ryo-ma/github-profile-trophy)
+[![Trophies](https://trophygithubreadmelang.cybee.dpdns.org/?username=xenzite&theme=onedark&no-frame=true&no-bg=true&column=4&margin-w=15&margin-h=15)](https://github.com/ryo-ma/github-profile-trophy)
 
 <img height="180" src="https://github-readme-stats.vercel.app/api?username=xenzite&show_icons=true&bg_color=00000000&title_color=7C3AED&text_color=8B5CF6&icon_color=7C3AED&hide_border=true" alt="GitHub Stats" />
 <img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=xenzite&background=00000000&border=00000000&hide_border=true&stroke=8B5CF6&ring=7C3AED&fire=C9A86A&currStreakLabel=7C3AED&currStreakNum=8B5CF6&sideLabels=7C3AED&sideNums=8B5CF6&dates=8B5CF6" alt="GitHub Streak" />

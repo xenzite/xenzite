@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,50:8B5CF6,100:06B6D4&height=240&section=header&text=Manjorul%20Islam%20Rifat&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Turning%20wild%20ideas%20into%20code%2C%20one%20commit%20at%20a%20time&descAlignY=56&descSize=16" alt="Manjorul Islam Rifat" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,50:8B5CF6,100:06B6D4&height=240&section=header&text=Manjorul%20Islam%20Rifat&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Turning%20wild%20ideas%20into%20code%2C%20one%20commit%20at%20a%20time&descAlignY=56&descSize=16" alt="Manjorul Islam Rifat" width="100%" />
 
 <img src="https://skillicons.dev/icons?i=py,js,ts,java,c,cpp,cs,go,rust,php,ruby,swift,kotlin,dart,html,css,bash&perline=17" alt="All programming languages" />
 
@@ -18,11 +18,15 @@
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" alt="Divider" width="100%" />
 
-## 👨‍💻 About Me
+## <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="32" alt="Wave" /> About Me
 
 > Turning wild ideas into code, one commit at a time.
+
+<table>
+<tr>
+<td width="62%" valign="top">
 
 I enjoy exploring new technologies, building practical software, and continuously improving through hands-on projects and collaboration. I care about clean code, thoughtful design, and products that solve real problems.
 
@@ -33,7 +37,16 @@ I enjoy exploring new technologies, building practical software, and continuousl
 - 📫 **Reach me at:** [xenzite@outlook.com](mailto:xenzite@outlook.com)
 - ⚡ **Fun fact:** Every great product starts as a wild idea
 
----
+</td>
+<td width="38%" align="center" valign="center">
+
+<img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="300" alt="Coding animation" />
+
+</td>
+</tr>
+</table>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" alt="Divider" width="100%" />
 
 ## 🛠️ Skills & Languages
 
@@ -71,7 +84,7 @@ I enjoy exploring new technologies, building practical software, and continuousl
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" alt="Divider" width="100%" />
 
 ## 🌐 Connect With Me
 
@@ -91,7 +104,7 @@ I enjoy exploring new technologies, building practical software, and continuousl
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" alt="Divider" width="100%" />
 
 ## 📊 GitHub Analytics
 
@@ -106,7 +119,19 @@ I enjoy exploring new technologies, building practical software, and continuousl
 
 </div>
 
----
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xenzite/xenzite/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/xenzite/xenzite/output/github-contribution-grid-snake.svg" />
+  <img alt="Animated contribution snake" src="https://raw.githubusercontent.com/xenzite/xenzite/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
+
+</div>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" alt="Divider" width="100%" />
 
 <div align="center">
 
@@ -114,6 +139,6 @@ I enjoy exploring new technologies, building practical software, and continuousl
 
 *Let's build something amazing together.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:8B5CF6,100:6366F1&height=120&section=footer" alt="Footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:8B5CF6,100:6366F1&height=120&section=footer&animation=twinkling" alt="Footer" width="100%" />
 
 </div>

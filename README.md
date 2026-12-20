@@ -1,14 +1,22 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E1065,50:6D28D9,100:A78BFA&height=240&section=header&text=Manjorul%20Islam%20Rifat&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Turning%20wild%20ideas%20into%20code%2C%20one%20commit%20at%20a%20time&descAlignY=56&descSize=16" alt="Manjorul Islam Rifat" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E1065,50:6D28D9,100:A78BFA&height=260&section=header&text=Manjorul%20Islam%20Rifat&fontSize=44&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Turning%20wild%20ideas%20into%20code%2C%20one%20commit%20at%20a%20time&descAlignY=55&descSize=17" alt="Manjorul Islam Rifat" width="100%" />
 
 <a href="https://github.com/xenzite">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=7C3AED&center=true&vCenter=true&width=620&lines=Software+Developer;Open+Source+Enthusiast;Turning+Ideas+Into+Products;Always+Learning%2C+Always+Building" alt="Typing headline" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2600&pause=900&color=7C3AED&center=true&vCenter=true&width=640&lines=Software+Developer;Open+Source+Enthusiast;Turning+Ideas+Into+Products;Always+Learning%2C+Always+Building" alt="Typing headline" />
 </a>
 
 <p>
+  <img src="https://img.shields.io/badge/Web_Development-6D28D9?style=flat-square" alt="Web Development" />
+  <img src="https://img.shields.io/badge/Mobile_Apps-7C3AED?style=flat-square" alt="Mobile Apps" />
+  <img src="https://img.shields.io/badge/Open_Source-8B5CF6?style=flat-square" alt="Open Source" />
+  <img src="https://img.shields.io/badge/UI%2FUX-A78BFA?style=flat-square" alt="UI/UX" />
+  <img src="https://img.shields.io/badge/Cloud_DevOps-4C1D95?style=flat-square" alt="Cloud and DevOps" />
+</p>
+
+<p>
   <a href="https://github.com/xenzite?tab=followers">
-    <img height="46" src="https://img.shields.io/badge/%E2%AD%90_Follow_Me_on_GitHub-7C3AED?style=for-the-badge&logo=github&logoColor=white&labelColor=6D28D9" alt="Follow me on GitHub" />
+    <img height="48" src="https://img.shields.io/badge/%E2%AD%90_Follow_Me_on_GitHub-7C3AED?style=for-the-badge&logo=github&logoColor=white&labelColor=6D28D9" alt="Follow me on GitHub" />
   </a>
 </p>
 
@@ -47,6 +55,12 @@ I enjoy exploring new technologies, building practical software, and continuousl
 </td>
 </tr>
 </table>
+
+<div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Developer quote" />
+
+</div>
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" alt="Divider" width="100%" />
 
@@ -107,6 +121,14 @@ I enjoy exploring new technologies, building practical software, and continuousl
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" alt="Divider" width="100%" />
 
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=xenzite&theme=radical&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" alt="GitHub trophies" />
+
+</div>
+
 ## 📊 GitHub Analytics
 
 <div align="center">
@@ -136,10 +158,14 @@ I enjoy exploring new technologies, building practical software, and continuousl
 
 <div align="center">
 
-### ✨ Thanks for visiting my profile!
+### 💜 Thanks for visiting my profile!
 
 *Let's build something amazing together.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A78BFA,50:6D28D9,100:2E1065&height=120&section=footer&animation=twinkling" alt="Footer" width="100%" />
+<a href="https://github.com/xenzite?tab=followers">
+  <img height="42" src="https://img.shields.io/badge/%E2%AD%90_Follow_Me-7C3AED?style=for-the-badge&logo=github&logoColor=white&labelColor=6D28D9" alt="Follow me" />
+</a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A78BFA,50:6D28D9,100:2E1065&height=140&section=footer&animation=twinkling" alt="Footer" width="100%" />
 
 </div>

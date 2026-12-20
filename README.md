@@ -12,7 +12,7 @@
 
 **Crafting premium digital experiences — where engineering precision meets refined design.**
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Visit-6D28D9?style=flat-square&labelColor=0B0614&logo=vercel&logoColor=EDE9FE)](https://rifat-xenzite.vercel.app)
+<!-- -->
 [![Email](https://img.shields.io/badge/EMAIL-xenzite%40outlook.com-6D28D9?style=flat-square&labelColor=0B0614)](mailto:xenzite@outlook.com)
 [![Sponsor](https://img.shields.io/badge/SPONSOR-Support-6D28D9?style=flat-square&labelColor=0B0614&logo=githubsponsors&logoColor=EDE9FE)](https://github.com/sponsors/xenzite)
 [![Profile Views](https://komarev.com/ghpvc/?username=xenzite&label=PROFILE%20VIEWS&color=6D28D9&style=flat-square)](https://github.com/xenzite)
@@ -118,7 +118,7 @@ As a hobby, I build small web projects and experiments, exploring frontend, back
 
 <!-- -->
 <!-- -->
-[![Instagram](https://img.shields.io/badge/Instagram-0B0614?style=flat-square&logo=instagram&logoColor=C4B5FD)](https://instagram.com/xenzite)
+<!-- -->
 [![Facebook](https://img.shields.io/badge/Facebook-0B0614?style=flat-square&logo=facebook&logoColor=C4B5FD)](https://facebook.com/xenzite)
 [![YouTube](https://img.shields.io/badge/YouTube-0B0614?style=flat-square&logo=youtube&logoColor=C4B5FD)](https://youtube.com/@xenzite)
 [![Discord](https://img.shields.io/badge/Discord-0B0614?style=flat-square&logo=discord&logoColor=C4B5FD)](https://discord.com/users/xenzite)

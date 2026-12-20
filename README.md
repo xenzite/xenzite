@@ -1,171 +1,163 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:100024,35:230050,70:32016E,100:3D0185&height=260&section=header&text=Manjorul%20Islam%20Rifat&fontSize=44&fontColor=F5F4FC&animation=twinkling&fontAlignY=35&desc=Turning%20wild%20ideas%20into%20code%2C%20one%20commit%20at%20a%20time&descAlignY=55&descSize=17" alt="Manjorul Islam Rifat" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0B0614,45:1E0A3C,75:3B1470,100:120826&height=230&section=header&text=Manjorul%20Islam%20Rifat&fontSize=42&fontColor=F5F0FF&animation=fadeIn&fontAlignY=38&desc=XENZITE%20%C2%B7%20SOFTWARE%20DEVELOPER&descAlignY=58&descSize=15" alt="Manjorul Islam Rifat — Xenzite" width="100%" />
 
 <a href="https://github.com/xenzite">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=24&letterSpacing=1px&duration=2600&pause=900&color=BEB5F4&center=true&vCenter=true&width=640&lines=Software+Developer;Open+Source+Enthusiast;Turning+Ideas+Into+Products;Always+Learning%2C+Always+Building" /><source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=24&letterSpacing=1px&duration=2600&pause=900&color=3D0185&center=true&vCenter=true&width=640&lines=Software+Developer;Open+Source+Enthusiast;Turning+Ideas+Into+Products;Always+Learning%2C+Always+Building" /><img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=24&letterSpacing=1px&duration=2600&pause=900&color=3D0185&center=true&vCenter=true&width=640&lines=Software+Developer;Open+Source+Enthusiast;Turning+Ideas+Into+Products;Always+Learning%2C+Always+Building" alt="Typing headline" /></picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&letterSpacing=1px&duration=2600&pause=900&color=C4B5FD&center=true&vCenter=true&width=680&lines=Full-Stack+Developer;Building+modern+web+experiences;Clean+code.+Refined+interfaces.;Turning+ideas+into+elegant+software" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&letterSpacing=1px&duration=2600&pause=900&color=5B21B6&center=true&vCenter=true&width=680&lines=Full-Stack+Developer;Building+modern+web+experiences;Clean+code.+Refined+interfaces.;Turning+ideas+into+elegant+software" />
+    <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&letterSpacing=1px&duration=2600&pause=900&color=7C3AED&center=true&vCenter=true&width=680&lines=Full-Stack+Developer;Building+modern+web+experiences;Clean+code.+Refined+interfaces.;Turning+ideas+into+elegant+software" alt="Full-Stack Developer" />
+  </picture>
 </a>
 
-<p>
-  <img src="https://img.shields.io/badge/Web_Development-1E023F?style=flat-square" alt="Web Development" />
-  <img src="https://img.shields.io/badge/Mobile_Apps-230050?style=flat-square" alt="Mobile Apps" />
-  <img src="https://img.shields.io/badge/Open_Source-32016E?style=flat-square" alt="Open Source" />
-  <img src="https://img.shields.io/badge/UI%2FUX-3D0185?style=flat-square" alt="UI/UX" />
-  <img src="https://img.shields.io/badge/Cloud_DevOps-2D0160?style=flat-square" alt="Cloud DevOps" />
-</p>
+**Crafting premium digital experiences — where engineering precision meets refined design.**
 
-<p>
-  <a href="https://github.com/xenzite?tab=followers">
-    <img height="48" src="https://img.shields.io/badge/%E2%AD%90_Follow_Me_on_GitHub-3D0185?style=for-the-badge&logo=github&logoColor=F5F4FC&labelColor=17002E" alt="Follow me on GitHub" />
-  </a>
-</p>
-
-<p>
-  <a href="https://github.com/xenzite?tab=followers"><img src="https://img.shields.io/github/followers/xenzite?label=Followers&style=for-the-badge&logo=github&color=32016E" alt="GitHub followers" /></a>
-  <a href="mailto:xenzite@outlook.com"><img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=xenzite&label=Profile%20views&color=2D0160&style=for-the-badge" alt="Profile views" />
-</p>
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Visit-6D28D9?style=flat-square&labelColor=0B0614&logo=vercel&logoColor=EDE9FE)](https://rifat-xenzite.vercel.app)
+[![Email](https://img.shields.io/badge/EMAIL-Contact-6D28D9?style=flat-square&labelColor=0B0614&logo=gmail&logoColor=EDE9FE)](mailto:manjorulrifat@gmail.com)
+[![Sponsor](https://img.shields.io/badge/SPONSOR-Support-6D28D9?style=flat-square&labelColor=0B0614&logo=githubsponsors&logoColor=EDE9FE)](https://github.com/sponsors/xenzite)
+[![Profile Views](https://komarev.com/ghpvc/?username=xenzite&label=PROFILE%20VIEWS&color=6D28D9&style=flat-square)](https://github.com/xenzite)
 
 </div>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" alt="Divider" width="100%" />
+---
 
-## <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="32" alt="Wave" /> About Me
+## About
 
-<p align="center"><em>“Turning wild ideas into code, one commit at a time.”</em></p>
+I am **Manjorul Islam Rifat** — known online as **Xenzite** — a software developer from **Bangladesh**, currently studying **Computer Science & Engineering** at **Daffodil International University**.
 
-<table>
-<tr>
-<td width="62%" valign="top">
+I build modern, scalable web applications with a focus on clean architecture, polished interfaces, and thoughtful user experience. My work spans frontend, backend, mobile, databases, and cloud — always with the same standard: **software that feels as good as it performs.**
 
-I enjoy exploring new technologies, building practical software, and continuously improving through hands-on projects and collaboration. I care about clean code, thoughtful design, and products that solve real problems.
-
-- 🔭 **Currently working on:** building and refining software projects
-- 🌱 **Currently learning:** new tools, frameworks, and technologies
-- 👯 **Looking to collaborate on:** interesting open-source projects
-- 💬 **Ask me about:** software development and turning ideas into products
-- 📫 **Reach me at:** [xenzite@outlook.com](mailto:xenzite@outlook.com)
-- ⚡ **Fun fact:** Every great product starts as a wild idea
-
-</td>
-<td width="38%" align="center" valign="center">
-
-<img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="300" alt="Coding animation" />
-
-</td>
-</tr>
-</table>
+- **Focus** — Full-stack web development, UI engineering, and scalable systems
+- **Currently exploring** — AI-powered applications, system design, and cloud architecture
+- **Open to** — Collaborations, open-source contributions, and ambitious product ideas
+- **Contact** — [manjorulrifat@gmail.com](mailto:manjorulrifat@gmail.com)
 
 <div align="center">
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Developer quote" />
+| Craft | Systems | Experience |
+| :---: | :---: | :---: |
+| Clean, maintainable code | Scalable architecture | Refined, intuitive interfaces |
 
 </div>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" alt="Divider" width="100%" />
+---
 
-<h2 align="center">🛠️ Skills & Languages</h2>
+## Expertise
+
+### Languages
 
 <div align="center">
 
-<h3 align="center">💻 Programming Languages</h3>
-
-<img src="https://skillicons.dev/icons?i=py,js,ts,java,c,cpp,cs,go,rust,php&perline=10" alt="Programming languages" />
-
-<img src="https://skillicons.dev/icons?i=ruby,swift,kotlin,dart,html,css,bash&perline=10" alt="More programming languages" />
-
-**Python · JavaScript · TypeScript · Java · C · C++ · C# · Go · Rust · PHP · Ruby · Swift · Kotlin · Dart · HTML5 · CSS3 · SQL · Bash**
-
-<h3 align="center">🚀 Frameworks & Libraries</h3>
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,vue,angular,nodejs,express,django,flask,spring,laravel&perline=10" alt="Frameworks" />
-
-<img src="https://skillicons.dev/icons?i=flutter,tailwind,bootstrap,jquery&perline=10" alt="More frameworks" />
-
-**React · Next.js · Vue.js · Angular · Node.js · Express · Django · Flask · Spring · Laravel · Flutter · React Native · Tailwind CSS · Bootstrap · jQuery**
-
-<h3 align="center">🗄️ Databases & Cloud</h3>
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,firebase,supabase,aws,gcp,azure&perline=10" alt="Databases and cloud" />
-
-**MySQL · PostgreSQL · MongoDB · Redis · SQLite · Firebase · Supabase · AWS · Google Cloud · Azure**
-
-<h3 align="center">🧰 Tools & Platforms</h3>
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,kubernetes,linux,vscode,figma,postman,npm,yarn&perline=10" alt="Tools" />
-
-<img src="https://skillicons.dev/icons?i=webpack,vite&perline=10" alt="More tools" />
-
-**Git · GitHub · Docker · Kubernetes · Linux · VS Code · Figma · Postman · npm · Yarn · Webpack · Vite · REST APIs · GraphQL**
+![Python](https://img.shields.io/badge/Python-120826?style=flat-square&logo=python&logoColor=C4B5FD)
+![JavaScript](https://img.shields.io/badge/JavaScript-120826?style=flat-square&logo=javascript&logoColor=C4B5FD)
+![TypeScript](https://img.shields.io/badge/TypeScript-120826?style=flat-square&logo=typescript&logoColor=C4B5FD)
+![Java](https://img.shields.io/badge/Java-120826?style=flat-square&logo=openjdk&logoColor=C4B5FD)
+![C](https://img.shields.io/badge/C-120826?style=flat-square&logo=c&logoColor=C4B5FD)
+![C++](https://img.shields.io/badge/C%2B%2B-120826?style=flat-square&logo=cplusplus&logoColor=C4B5FD)
+![C#](https://img.shields.io/badge/C%23-120826?style=flat-square&logo=csharp&logoColor=C4B5FD)
+![Go](https://img.shields.io/badge/Go-120826?style=flat-square&logo=go&logoColor=C4B5FD)
+![Rust](https://img.shields.io/badge/Rust-120826?style=flat-square&logo=rust&logoColor=C4B5FD)
+![PHP](https://img.shields.io/badge/PHP-120826?style=flat-square&logo=php&logoColor=C4B5FD)
+![Ruby](https://img.shields.io/badge/Ruby-120826?style=flat-square&logo=ruby&logoColor=C4B5FD)
+![Swift](https://img.shields.io/badge/Swift-120826?style=flat-square&logo=swift&logoColor=C4B5FD)
+![Kotlin](https://img.shields.io/badge/Kotlin-120826?style=flat-square&logo=kotlin&logoColor=C4B5FD)
+![HTML5](https://img.shields.io/badge/HTML5-120826?style=flat-square&logo=html5&logoColor=C4B5FD)
+![CSS3](https://img.shields.io/badge/CSS3-120826?style=flat-square&logo=css3&logoColor=C4B5FD)
 
 </div>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" alt="Divider" width="100%" />
-
-<h2 align="center">🌐 Connect With Me</h2>
+### Frameworks & Libraries
 
 <div align="center">
 
-<a href="https://github.com/xenzite" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/xenzite" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://x.com/xenzite" target="_blank"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-<a href="https://www.instagram.com/xenzite" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<a href="https://www.facebook.com/xenzite" target="_blank"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
-<a href="https://www.youtube.com/@xenzite" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-<a href="https://dev.to/xenzite" target="_blank"><img src="https://img.shields.io/badge/DEV-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="DEV" /></a>
-<a href="https://medium.com/@xenzite" target="_blank"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
-<a href="https://codepen.io/xenzite" target="_blank"><img src="https://img.shields.io/badge/CodePen-000000?style=for-the-badge&logo=codepen&logoColor=white" alt="CodePen" /></a>
-<a href="mailto:xenzite@outlook.com"><img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="Email" /></a>
+![React](https://img.shields.io/badge/React-120826?style=flat-square&logo=react&logoColor=C4B5FD)
+![Next.js](https://img.shields.io/badge/Next.js-120826?style=flat-square&logo=nextdotjs&logoColor=C4B5FD)
+![Vue.js](https://img.shields.io/badge/Vue.js-120826?style=flat-square&logo=vuedotjs&logoColor=C4B5FD)
+![Angular](https://img.shields.io/badge/Angular-120826?style=flat-square&logo=angular&logoColor=C4B5FD)
+![Node.js](https://img.shields.io/badge/Node.js-120826?style=flat-square&logo=nodedotjs&logoColor=C4B5FD)
+![Express](https://img.shields.io/badge/Express-120826?style=flat-square&logo=express&logoColor=C4B5FD)
+![Django](https://img.shields.io/badge/Django-120826?style=flat-square&logo=django&logoColor=C4B5FD)
+![Flask](https://img.shields.io/badge/Flask-120826?style=flat-square&logo=flask&logoColor=C4B5FD)
+![Laravel](https://img.shields.io/badge/Laravel-120826?style=flat-square&logo=laravel&logoColor=C4B5FD)
+![Spring](https://img.shields.io/badge/Spring-120826?style=flat-square&logo=spring&logoColor=C4B5FD)
+![.NET](https://img.shields.io/badge/.NET-120826?style=flat-square&logo=dotnet&logoColor=C4B5FD)
+![Flutter](https://img.shields.io/badge/Flutter-120826?style=flat-square&logo=flutter&logoColor=C4B5FD)
+![React Native](https://img.shields.io/badge/React_Native-120826?style=flat-square&logo=react&logoColor=C4B5FD)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-120826?style=flat-square&logo=tailwindcss&logoColor=C4B5FD)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-120826?style=flat-square&logo=bootstrap&logoColor=C4B5FD)
 
 </div>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" alt="Divider" width="100%" />
-
-<h2 align="center">🏆 GitHub Trophies</h2>
+### Data, Cloud & Tools
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=xenzite&theme=radical&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" alt="GitHub trophies" />
+![MongoDB](https://img.shields.io/badge/MongoDB-120826?style=flat-square&logo=mongodb&logoColor=C4B5FD)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-120826?style=flat-square&logo=postgresql&logoColor=C4B5FD)
+![MySQL](https://img.shields.io/badge/MySQL-120826?style=flat-square&logo=mysql&logoColor=C4B5FD)
+![Redis](https://img.shields.io/badge/Redis-120826?style=flat-square&logo=redis&logoColor=C4B5FD)
+![Firebase](https://img.shields.io/badge/Firebase-120826?style=flat-square&logo=firebase&logoColor=C4B5FD)
+![Supabase](https://img.shields.io/badge/Supabase-120826?style=flat-square&logo=supabase&logoColor=C4B5FD)
+![Git](https://img.shields.io/badge/Git-120826?style=flat-square&logo=git&logoColor=C4B5FD)
+![Docker](https://img.shields.io/badge/Docker-120826?style=flat-square&logo=docker&logoColor=C4B5FD)
+![AWS](https://img.shields.io/badge/AWS-120826?style=flat-square&logo=amazonaws&logoColor=C4B5FD)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-120826?style=flat-square&logo=googlecloud&logoColor=C4B5FD)
+![Azure](https://img.shields.io/badge/Azure-120826?style=flat-square&logo=microsoftazure&logoColor=C4B5FD)
+![Linux](https://img.shields.io/badge/Linux-120826?style=flat-square&logo=linux&logoColor=C4B5FD)
+![VS Code](https://img.shields.io/badge/VS_Code-120826?style=flat-square&logo=visualstudiocode&logoColor=C4B5FD)
+![Figma](https://img.shields.io/badge/Figma-120826?style=flat-square&logo=figma&logoColor=C4B5FD)
+![Postman](https://img.shields.io/badge/Postman-120826?style=flat-square&logo=postman&logoColor=C4B5FD)
 
 </div>
 
-<h2 align="center">📊 GitHub Analytics</h2>
+---
+
+## Connect
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=xenzite&show_icons=true&hide_border=true&include_all_commits=true&title_color=BEB5F4&icon_color=DDD7F9&text_color=F5F4FC&bg_color=00000000" /><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=xenzite&show_icons=true&hide_border=true&include_all_commits=true&title_color=3D0185&icon_color=32016E&text_color=32016E&bg_color=00000000" /><img height="180" src="https://github-readme-stats.vercel.app/api?username=xenzite&show_icons=true&hide_border=true&include_all_commits=true&title_color=3D0185&icon_color=32016E&text_color=32016E&bg_color=00000000" alt="Manjorul Islam Rifat's GitHub stats" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=xenzite&layout=compact&hide_border=true&title_color=BEB5F4&text_color=F5F4FC&bg_color=00000000" /><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=xenzite&layout=compact&hide_border=true&title_color=3D0185&text_color=32016E&bg_color=00000000" /><img height="180" src="https://github-readme-stats.vercel.app/api/top-langs?username=xenzite&layout=compact&hide_border=true&title_color=3D0185&text_color=32016E&bg_color=00000000" alt="Top languages" /></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=xenzite&hide_border=true&background=00000000&ring=BEB5F4&fire=DDD7F9&currStreakLabel=BEB5F4&currStreakNum=F5F4FC&sideNums=DDD7F9&sideLabels=BEB5F4&dates=DDD7F9" /><source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=xenzite&hide_border=true&background=00000000&ring=3D0185&fire=32016E&currStreakLabel=3D0185&currStreakNum=17002E&sideNums=32016E&sideLabels=3D0185&dates=2D0160" /><img src="https://github-readme-streak-stats.herokuapp.com/?user=xenzite&hide_border=true&background=00000000&ring=3D0185&fire=32016E&currStreakLabel=3D0185&currStreakNum=17002E&sideNums=32016E&sideLabels=3D0185&dates=2D0160" alt="GitHub streak" /></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=xenzite&hide_border=true&area=true&bg_color=00000000&color=DDD7F9&line=BEB5F4&point=F5F4FC&title_color=F5F4FC" /><source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=xenzite&hide_border=true&area=true&bg_color=00000000&color=32016E&line=3D0185&point=17002E&title_color=3D0185" /><img src="https://github-readme-activity-graph.vercel.app/graph?username=xenzite&hide_border=true&area=true&bg_color=00000000&color=32016E&line=3D0185&point=17002E&title_color=3D0185" alt="Contribution activity graph" width="100%" /></picture>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0B0614?style=flat-square&logo=linkedin&logoColor=C4B5FD)](https://linkedin.com/in/manjorul-islam-rifat)
+[![Twitter](https://img.shields.io/badge/Twitter-0B0614?style=flat-square&logo=twitter&logoColor=C4B5FD)](https://twitter.com/itsxenzite)
+[![Instagram](https://img.shields.io/badge/Instagram-0B0614?style=flat-square&logo=instagram&logoColor=C4B5FD)](https://instagram.com/itsxenzite)
+[![Facebook](https://img.shields.io/badge/Facebook-0B0614?style=flat-square&logo=facebook&logoColor=C4B5FD)](https://facebook.com/itsxenzite)
+[![YouTube](https://img.shields.io/badge/YouTube-0B0614?style=flat-square&logo=youtube&logoColor=C4B5FD)](https://youtube.com/@itsxenzite)
+[![Discord](https://img.shields.io/badge/Discord-0B0614?style=flat-square&logo=discord&logoColor=C4B5FD)](https://discord.com/users/itsxenzite)
+[![Telegram](https://img.shields.io/badge/Telegram-0B0614?style=flat-square&logo=telegram&logoColor=C4B5FD)](https://t.me/itsxenzite)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-0B0614?style=flat-square&logo=whatsapp&logoColor=C4B5FD)](https://wa.me/itsxenzite)
+[![Medium](https://img.shields.io/badge/Medium-0B0614?style=flat-square&logo=medium&logoColor=C4B5FD)](https://medium.com/@itsxenzite)
+[![Dev.to](https://img.shields.io/badge/Dev.to-0B0614?style=flat-square&logo=devdotto&logoColor=C4B5FD)](https://dev.to/itsxenzite)
 
 </div>
 
-<h2 align="center">🐍 Contribution Snake</h2>
+---
+
+## Recognition & Activity
 
 <div align="center">
+
+[![Trophies](https://github-profile-trophy.vercel.app/?username=xenzite&theme=onedark&no-frame=true&no-bg=true&column=4&margin-w=15&margin-h=15)](https://github.com/ryo-ma/github-profile-trophy)
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=xenzite&show_icons=true&bg_color=0B0614&title_color=D8C7A3&text_color=C4B5FD&icon_color=8B5CF6&border_color=3B1470&hide_border=false" alt="GitHub Stats" />
+<img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=xenzite&background=0B0614&border=3B1470&stroke=3B1470&ring=8B5CF6&fire=D8C7A3&currStreakLabel=D8C7A3&currStreakNum=F5F0FF&sideLabels=C4B5FD&sideNums=F5F0FF&dates=A78BFA" alt="GitHub Streak" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=xenzite&bg_color=0B0614&color=C4B5FD&line=8B5CF6&point=D8C7A3&area=true&hide_border=true" alt="Contribution Graph" width="100%" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xenzite/xenzite/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/xenzite/xenzite/output/github-contribution-grid-snake.svg" />
-  <img alt="Animated contribution snake" src="https://raw.githubusercontent.com/xenzite/xenzite/output/github-contribution-grid-snake.svg" width="100%" />
+  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/xenzite/xenzite/output/github-contribution-grid-snake.svg" />
 </picture>
 
 </div>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" alt="Divider" width="100%" />
+---
 
 <div align="center">
 
-### 💜 Thanks for visiting my profile!
+**XENZITE** &nbsp;·&nbsp; Obsidian `#0B0614` &nbsp;·&nbsp; Violet `#7C3AED` &nbsp;·&nbsp; Lavender `#C4B5FD` &nbsp;·&nbsp; Champagne `#D8C7A3`
 
-*Let's build something amazing together.*
+*Turning wild ideas into code — one commit at a time.*
 
-<a href="https://github.com/xenzite?tab=followers">
-  <img height="42" src="https://img.shields.io/badge/%E2%AD%90_Follow_Me-3D0185?style=for-the-badge&logo=github&logoColor=F5F4FC&labelColor=17002E" alt="Follow me" />
-</a>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:100024,35:230050,70:32016E,100:3D0185&height=140&section=footer&animation=twinkling" alt="Footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:120826,50:3B1470,100:0B0614&height=90&section=footer&text=Crafted%20with%20precision&fontSize=16&fontColor=C4B5FD&fontAlignY=65" alt="Crafted with precision" width="100%" />
 
 </div>

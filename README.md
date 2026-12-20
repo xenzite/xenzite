@@ -140,7 +140,7 @@ I build modern, scalable web applications with a focus on clean architecture, po
 <img height="180" src="https://github-readme-stats.vercel.app/api?username=xenzite&show_icons=true&bg_color=00000000&title_color=7C3AED&text_color=8B5CF6&icon_color=7C3AED&hide_border=true" alt="GitHub Stats" />
 <img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=xenzite&background=00000000&border=00000000&hide_border=true&stroke=8B5CF6&ring=7C3AED&fire=C9A86A&currStreakLabel=7C3AED&currStreakNum=8B5CF6&sideLabels=7C3AED&sideNums=8B5CF6&dates=8B5CF6" alt="GitHub Streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=xenzite&bg_color=00000000&color=7C3AED&line=8B5CF6&point=C9A86A&area=true&hide_border=true" alt="Contribution Graph" width="100%" />
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=xenzite&bg_color=00000000&color=7C3AED&line=8B5CF6&point=C9A86A&area=true&hide_border=true" alt="Contribution Graph" width="100%" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xenzite/xenzite/output/github-contribution-grid-snake-dark.svg" />

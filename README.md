@@ -18,6 +18,7 @@ Turning wild ideas into code, one commit at a time. I enjoy exploring new techno
 - 🌱 I'm currently learning new tools and technologies
 - 👯 I'm looking to collaborate on interesting open-source projects
 - 💬 Ask me about software development and turning ideas into products
+- 📫 How to reach me: [xenzite@outlook.com](mailto:xenzite@outlook.com)
 
 ---
 

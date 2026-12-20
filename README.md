@@ -166,6 +166,6 @@ I enjoy exploring new technologies, building practical software, and continuousl
   <img height="42" src="https://img.shields.io/badge/%E2%AD%90_Follow_Me-3D0185?style=for-the-badge&logo=github&logoColor=F5F4FC&labelColor=17002E" alt="Follow me" />
 </a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:BEB5F4,35:32016E,70:230050,100:100024&height=140&section=footer&animation=twinkling" alt="Footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:100024,35:230050,70:32016E,100:3D0185&height=140&section=footer&animation=twinkling" alt="Footer" width="100%" />
 
 </div>

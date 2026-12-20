@@ -12,7 +12,7 @@
 
 <p>
   <a href="https://github.com/xenzite"><img src="https://img.shields.io/github/followers/xenzite?label=Follow&style=for-the-badge&logo=github&color=181717" alt="GitHub followers" /></a>
-  <a href="mailto:xenzite@outlook.com"><img src="https://img.shields.io/badge/Email-xenzite%40outlook.com-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="Email" /></a>
+  <a href="mailto:xenzite@outlook.com"><img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="Email" /></a>
   <img src="https://komarev.com/ghpvc/?username=xenzite&label=Profile%20views&color=8B5CF6&style=for-the-badge" alt="Profile views" />
 </p>
 
@@ -90,17 +90,16 @@ I enjoy exploring new technologies, building practical software, and continuousl
 
 <div align="center">
 
-<a href="https://github.com/xenzite"><img src="https://img.shields.io/badge/GitHub-xenzite-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/xenzite"><img src="https://img.shields.io/badge/LinkedIn-xenzite-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://x.com/xenzite"><img src="https://img.shields.io/badge/X-xenzite-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-<a href="https://www.instagram.com/xenzite"><img src="https://img.shields.io/badge/Instagram-xenzite-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<a href="https://www.facebook.com/xenzite"><img src="https://img.shields.io/badge/Facebook-xenzite-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
-<a href="https://www.youtube.com/@xenzite"><img src="https://img.shields.io/badge/YouTube-%40xenzite-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-<a href="https://dev.to/xenzite"><img src="https://img.shields.io/badge/DEV-xenzite-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="DEV" /></a>
-<a href="https://medium.com/@xenzite"><img src="https://img.shields.io/badge/Medium-%40xenzite-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
-<a href="https://codepen.io/xenzite"><img src="https://img.shields.io/badge/CodePen-xenzite-000000?style=for-the-badge&logo=codepen&logoColor=white" alt="CodePen" /></a>
-
-**All social handles: @xenzite**
+<a href="https://github.com/xenzite" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/xenzite" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://x.com/xenzite" target="_blank"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+<a href="https://www.instagram.com/xenzite" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://www.facebook.com/xenzite" target="_blank"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+<a href="https://www.youtube.com/@xenzite" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+<a href="https://dev.to/xenzite" target="_blank"><img src="https://img.shields.io/badge/DEV-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="DEV" /></a>
+<a href="https://medium.com/@xenzite" target="_blank"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+<a href="https://codepen.io/xenzite" target="_blank"><img src="https://img.shields.io/badge/CodePen-000000?style=for-the-badge&logo=codepen&logoColor=white" alt="CodePen" /></a>
+<a href="mailto:xenzite@outlook.com"><img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="Email" /></a>
 
 </div>
 

@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0B0614,45:1E0A3C,75:3B1470,100:120826&height=230&section=header&text=Manjorul%20Islam%20Rifat&fontSize=42&fontColor=F5F0FF&animation=fadeIn&fontAlignY=38&desc=XENZITE%20%C2%B7%20SOFTWARE%20DEVELOPER&descAlignY=58&descSize=15" alt="Manjorul Islam Rifat — Xenzite" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0B0614,45:1E0A3C,75:3B1470,100:120826&height=230&section=header&text=MANJORUL%20ISLAM%20RIFAT&fontSize=54&fontColor=F5F0FF&animation=fadeIn&fontAlignY=38&desc=%E2%80%94%20X%20E%20N%20Z%20I%20T%20E%20%C2%B7%20H%20O%20B%20B%20Y%20%C2%B7%20D%20E%20V%20E%20L%20O%20P%20E%20R%20%E2%80%94&descAlignY=60&descSize=15" alt="Manjorul Islam Rifat — Xenzite" width="100%" />
 
 <a href="https://github.com/xenzite">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&letterSpacing=1px&duration=2600&pause=900&color=C4B5FD&center=true&vCenter=true&width=680&lines=Full-Stack+Developer;Building+modern+web+experiences;Clean+code.+Refined+interfaces.;Turning+ideas+into+elegant+software" />
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&letterSpacing=1px&duration=2600&pause=900&color=5B21B6&center=true&vCenter=true&width=680&lines=Full-Stack+Developer;Building+modern+web+experiences;Clean+code.+Refined+interfaces.;Turning+ideas+into+elegant+software" />
-    <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&letterSpacing=1px&duration=2600&pause=900&color=7C3AED&center=true&vCenter=true&width=680&lines=Full-Stack+Developer;Building+modern+web+experiences;Clean+code.+Refined+interfaces.;Turning+ideas+into+elegant+software" alt="Full-Stack Developer" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&letterSpacing=1px&duration=2600&pause=900&color=C4B5FD&center=true&vCenter=true&width=680&lines=Hobby+Developer;Building+modern+web+experiences;Clean+code.+Refined+interfaces.;Turning+ideas+into+elegant+software" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&letterSpacing=1px&duration=2600&pause=900&color=5B21B6&center=true&vCenter=true&width=680&lines=Hobby+Developer;Building+modern+web+experiences;Clean+code.+Refined+interfaces.;Turning+ideas+into+elegant+software" />
+    <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&letterSpacing=1px&duration=2600&pause=900&color=7C3AED&center=true&vCenter=true&width=680&lines=Hobby+Developer;Building+modern+web+experiences;Clean+code.+Refined+interfaces.;Turning+ideas+into+elegant+software" alt="Hobby Developer" />
   </picture>
 </a>
 
@@ -23,11 +23,11 @@
 
 ## About
 
-I am **Manjorul Islam Rifat** — known online as **Xenzite** (`@xenzite`) — a software developer from **Bangladesh** with a background in **Computer Science & Engineering**.
+I am **Manjorul Islam Rifat** — known online as **Xenzite** (`@xenzite`) — a hobby developer from **Bangladesh** — I code for the joy of building.
 
-I build modern, scalable web applications with a focus on clean architecture, polished interfaces, and thoughtful user experience. My work spans frontend, backend, mobile, databases, and cloud — always with the same standard: **software that feels as good as it performs.**
+As a hobby, I build small web projects and experiments, exploring frontend, backend, mobile, databases, and cloud — always with the same standard: **software that feels as good as it performs.**
 
-- **Focus** — Full-stack web development, UI engineering, and scalable systems
+- **Focus** — Hobby projects, web experiments, and learning by building
 - **Currently exploring** — AI-powered applications, system design, and cloud architecture
 - **Open to** — Collaborations, open-source contributions, and ambitious product ideas
 - **Contact** — [xenzite@outlook.com](mailto:xenzite@outlook.com)
@@ -100,11 +100,11 @@ I build modern, scalable web applications with a focus on clean architecture, po
 ![Supabase](https://img.shields.io/badge/Supabase-120826?style=flat-square&logo=supabase&logoColor=C4B5FD)
 ![Git](https://img.shields.io/badge/Git-120826?style=flat-square&logo=git&logoColor=C4B5FD)
 ![Docker](https://img.shields.io/badge/Docker-120826?style=flat-square&logo=docker&logoColor=C4B5FD)
-![AWS](https://img.shields.io/badge/AWS-120826?style=flat-square&logo=amazonaws&logoColor=C4B5FD)
+<img height="28" src="https://skillicons.dev/icons?i=aws&theme=dark" alt="AWS" /> <img src="https://img.shields.io/badge/AWS-120826?style=flat-square" alt="AWS" />
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-120826?style=flat-square&logo=googlecloud&logoColor=C4B5FD)
-![Azure](https://img.shields.io/badge/Azure-120826?style=flat-square&logo=microsoftazure&logoColor=C4B5FD)
+<img height="28" src="https://skillicons.dev/icons?i=azure&theme=dark" alt="Azure" /> <img src="https://img.shields.io/badge/Azure-120826?style=flat-square" alt="Azure" />
 ![Linux](https://img.shields.io/badge/Linux-120826?style=flat-square&logo=linux&logoColor=C4B5FD)
-![VS Code](https://img.shields.io/badge/VS_Code-120826?style=flat-square&logo=visualstudiocode&logoColor=C4B5FD)
+<img height="28" src="https://skillicons.dev/icons?i=vscode&theme=dark" alt="VS Code" /> <img src="https://img.shields.io/badge/VS_Code-120826?style=flat-square" alt="VS Code" />
 ![Figma](https://img.shields.io/badge/Figma-120826?style=flat-square&logo=figma&logoColor=C4B5FD)
 ![Postman](https://img.shields.io/badge/Postman-120826?style=flat-square&logo=postman&logoColor=C4B5FD)
 
@@ -116,8 +116,8 @@ I build modern, scalable web applications with a focus on clean architecture, po
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0B0614?style=flat-square&logo=linkedin&logoColor=C4B5FD)](https://linkedin.com/in/xenzite)
-[![Twitter](https://img.shields.io/badge/Twitter-0B0614?style=flat-square&logo=twitter&logoColor=C4B5FD)](https://twitter.com/xenzite)
+<a href="https://linkedin.com/in/xenzite"><img height="28" src="https://skillicons.dev/icons?i=linkedin&theme=dark" alt="LinkedIn" /> <img src="https://img.shields.io/badge/LinkedIn-0B0614?style=flat-square" alt="LinkedIn" /></a>
+<a href="https://twitter.com/xenzite"><img height="28" src="https://skillicons.dev/icons?i=twitter&theme=dark" alt="X" /> <img src="https://img.shields.io/badge/X-0B0614?style=flat-square" alt="X" /></a>
 [![Instagram](https://img.shields.io/badge/Instagram-0B0614?style=flat-square&logo=instagram&logoColor=C4B5FD)](https://instagram.com/xenzite)
 [![Facebook](https://img.shields.io/badge/Facebook-0B0614?style=flat-square&logo=facebook&logoColor=C4B5FD)](https://facebook.com/xenzite)
 [![YouTube](https://img.shields.io/badge/YouTube-0B0614?style=flat-square&logo=youtube&logoColor=C4B5FD)](https://youtube.com/@xenzite)
@@ -154,7 +154,7 @@ I build modern, scalable web applications with a focus on clean architecture, po
 
 <div align="center">
 
-**XENZITE** &nbsp;·&nbsp; Obsidian `#0B0614` &nbsp;·&nbsp; Violet `#7C3AED` &nbsp;·&nbsp; Lavender `#C4B5FD` &nbsp;·&nbsp; Champagne `#D8C7A3`
+</div>  ---  ## Copyright  <div align="center">  © 2026 **Manjorul Islam Rifat (Xenzite)**. All rights reserved.  The design and content of this profile are the intellectual property of Xenzite. Please do not copy or reuse without permission.
 
 *Turning wild ideas into code — one commit at a time.*
 

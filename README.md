@@ -1,21 +1,21 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E4429,50:238636,100:3FB950&height=240&section=header&text=Manjorul%20Islam%20Rifat&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Turning%20wild%20ideas%20into%20code%2C%20one%20commit%20at%20a%20time&descAlignY=56&descSize=16" alt="Manjorul Islam Rifat" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E1065,50:6D28D9,100:A78BFA&height=240&section=header&text=Manjorul%20Islam%20Rifat&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Turning%20wild%20ideas%20into%20code%2C%20one%20commit%20at%20a%20time&descAlignY=56&descSize=16" alt="Manjorul Islam Rifat" width="100%" />
 
 <a href="https://github.com/xenzite">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=2EA043&center=true&vCenter=true&width=620&lines=Software+Developer;Open+Source+Enthusiast;Turning+Ideas+Into+Products;Always+Learning%2C+Always+Building" alt="Typing headline" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=7C3AED&center=true&vCenter=true&width=620&lines=Software+Developer;Open+Source+Enthusiast;Turning+Ideas+Into+Products;Always+Learning%2C+Always+Building" alt="Typing headline" />
 </a>
 
 <p>
   <a href="https://github.com/xenzite?tab=followers">
-    <img height="46" src="https://img.shields.io/badge/%E2%AD%90_Follow_Me_on_GitHub-2EA043?style=for-the-badge&logo=github&logoColor=white&labelColor=238636" alt="Follow me on GitHub" />
+    <img height="46" src="https://img.shields.io/badge/%E2%AD%90_Follow_Me_on_GitHub-7C3AED?style=for-the-badge&logo=github&logoColor=white&labelColor=6D28D9" alt="Follow me on GitHub" />
   </a>
 </p>
 
 <p>
-  <a href="https://github.com/xenzite?tab=followers"><img src="https://img.shields.io/github/followers/xenzite?label=Followers&style=for-the-badge&logo=github&color=238636" alt="GitHub followers" /></a>
+  <a href="https://github.com/xenzite?tab=followers"><img src="https://img.shields.io/github/followers/xenzite?label=Followers&style=for-the-badge&logo=github&color=6D28D9" alt="GitHub followers" /></a>
   <a href="mailto:xenzite@outlook.com"><img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=xenzite&label=Profile%20views&color=2EA043&style=for-the-badge" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=xenzite&label=Profile%20views&color=7C3AED&style=for-the-badge" alt="Profile views" />
 </p>
 
 </div>
@@ -111,12 +111,12 @@ I enjoy exploring new technologies, building practical software, and continuousl
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=xenzite&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&title_color=3FB950&icon_color=2EA043" alt="Manjorul Islam Rifat's GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs?username=xenzite&layout=compact&theme=github_dark&hide_border=true&title_color=3FB950" alt="Top languages" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=xenzite&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&title_color=A78BFA&icon_color=8B5CF6" alt="Manjorul Islam Rifat's GitHub stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs?username=xenzite&layout=compact&theme=github_dark&hide_border=true&title_color=A78BFA" alt="Top languages" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=xenzite&theme=github-dark-blue&hide_border=true&ring=2EA043&fire=3FB950&currStreakLabel=3FB950" alt="GitHub streak" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=xenzite&theme=github-dark-blue&hide_border=true&ring=7C3AED&fire=A78BFA&currStreakLabel=A78BFA" alt="GitHub streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=xenzite&theme=github&hide_border=true&area=true&color=2EA043&line=3FB950&point=238636" alt="Contribution activity graph" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=xenzite&theme=github-compact&hide_border=true&area=true&color=A78BFA&line=8B5CF6&point=6D28D9" alt="Contribution activity graph" width="100%" />
 
 </div>
 
@@ -140,6 +140,6 @@ I enjoy exploring new technologies, building practical software, and continuousl
 
 *Let's build something amazing together.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3FB950,50:238636,100:0E4429&height=120&section=footer&animation=twinkling" alt="Footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A78BFA,50:6D28D9,100:2E1065&height=120&section=footer&animation=twinkling" alt="Footer" width="100%" />
 
 </div>

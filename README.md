@@ -12,7 +12,7 @@
 
 **Crafting premium digital experiences — where engineering precision meets refined design.**
 
-<!-- -->
+
 [![Email](https://img.shields.io/badge/EMAIL-xenzite%40outlook.com-6D28D9?style=flat-square&labelColor=0B0614)](mailto:xenzite@outlook.com)
 [![Sponsor](https://img.shields.io/badge/SPONSOR-Support-6D28D9?style=flat-square&labelColor=0B0614&logo=githubsponsors&logoColor=EDE9FE)](https://github.com/sponsors/xenzite)
 [![Profile Views](https://komarev.com/ghpvc/?username=xenzite&label=PROFILE%20VIEWS&color=6D28D9&style=flat-square)](https://github.com/xenzite)
@@ -116,16 +116,16 @@ As a hobby, I build small web projects and experiments, exploring frontend, back
 
 <div align="center">
 
-<!-- -->
-<!-- -->
-<!-- -->
-[![Facebook](https://img.shields.io/badge/Facebook-0B0614?style=flat-square&logo=facebook&logoColor=C4B5FD)](https://facebook.com/xenzite)
-[![YouTube](https://img.shields.io/badge/YouTube-0B0614?style=flat-square&logo=youtube&logoColor=C4B5FD)](https://youtube.com/@xenzite)
-[![Discord](https://img.shields.io/badge/Discord-0B0614?style=flat-square&logo=discord&logoColor=C4B5FD)](https://discord.com/users/xenzite)
-[![Telegram](https://img.shields.io/badge/Telegram-0B0614?style=flat-square&logo=telegram&logoColor=C4B5FD)](https://t.me/xenzite)
-<!-- -->
-<!-- -->
-[![Dev.to](https://img.shields.io/badge/Dev.to-0B0614?style=flat-square&logo=devdotto&logoColor=C4B5FD)](https://dev.to/xenzite)
+
+
+
+<a href="https://facebook.com/xenzite"><img height="15" src="https://img.shields.io/badge/Facebook-0B0614?style=flat-square&logo=facebook&logoColor=C4B5FD" alt="Facebook" /></a>
+<a href="https://youtube.com/@xenzite"><img height="15" src="https://img.shields.io/badge/YouTube-0B0614?style=flat-square&logo=youtube&logoColor=C4B5FD" alt="YouTube" /></a>
+<a href="https://discord.gg/PkzBQyZPhY"><img height="15" src="https://img.shields.io/badge/Discord-0B0614?style=flat-square&logo=discord&logoColor=C4B5FD" alt="Discord" /></a>
+<a href="https://t.me/xenzite"><img height="15" src="https://img.shields.io/badge/Telegram-0B0614?style=flat-square&logo=telegram&logoColor=C4B5FD" alt="Telegram" /></a> <a href="https://dev.to/xenzite"><img height="15" src="https://img.shields.io/badge/Dev.to-0B0614?style=flat-square&logo=devdotto&logoColor=C4B5FD" alt="Dev.to profile" /></a>
+
+
+
 
 </div>
 

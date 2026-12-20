@@ -100,11 +100,11 @@ As a hobby, I build small web projects and experiments, exploring frontend, back
 ![Supabase](https://img.shields.io/badge/Supabase-120826?style=flat-square&logo=supabase&logoColor=C4B5FD)
 ![Git](https://img.shields.io/badge/Git-120826?style=flat-square&logo=git&logoColor=C4B5FD)
 ![Docker](https://img.shields.io/badge/Docker-120826?style=flat-square&logo=docker&logoColor=C4B5FD)
-<img height="28" src="https://skillicons.dev/icons?i=aws&theme=dark" alt="AWS" /> <img src="https://img.shields.io/badge/AWS-120826?style=flat-square" alt="AWS" />
+<img height="14" src="https://api.iconify.design/fa6-brands/aws.svg?color=%23C4B5FD" alt="" /> <img src="https://img.shields.io/badge/AWS-120826?style=flat-square" alt="AWS" />
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-120826?style=flat-square&logo=googlecloud&logoColor=C4B5FD)
-<img height="28" src="https://skillicons.dev/icons?i=azure&theme=dark" alt="Azure" /> <img src="https://img.shields.io/badge/Azure-120826?style=flat-square" alt="Azure" />
+<img height="14" src="https://api.iconify.design/mdi/microsoft-azure.svg?color=%23C4B5FD" alt="" /> <img src="https://img.shields.io/badge/Azure-120826?style=flat-square" alt="Azure" />
 ![Linux](https://img.shields.io/badge/Linux-120826?style=flat-square&logo=linux&logoColor=C4B5FD)
-<img height="28" src="https://skillicons.dev/icons?i=vscode&theme=dark" alt="VS Code" /> <img src="https://img.shields.io/badge/VS_Code-120826?style=flat-square" alt="VS Code" />
+<img height="14" src="https://api.iconify.design/mdi/microsoft-visual-studio-code.svg?color=%23C4B5FD" alt="" /> <img src="https://img.shields.io/badge/VS_Code-120826?style=flat-square" alt="VS Code" />
 ![Figma](https://img.shields.io/badge/Figma-120826?style=flat-square&logo=figma&logoColor=C4B5FD)
 ![Postman](https://img.shields.io/badge/Postman-120826?style=flat-square&logo=postman&logoColor=C4B5FD)
 
@@ -112,12 +112,12 @@ As a hobby, I build small web projects and experiments, exploring frontend, back
 
 ---
 
-## Connect
+## Social Media
 
 <div align="center">
 
-<a href="https://linkedin.com/in/xenzite"><img height="28" src="https://skillicons.dev/icons?i=linkedin&theme=dark" alt="LinkedIn" /> <img src="https://img.shields.io/badge/LinkedIn-0B0614?style=flat-square" alt="LinkedIn" /></a>
-<a href="https://twitter.com/xenzite"><img height="28" src="https://skillicons.dev/icons?i=twitter&theme=dark" alt="X" /> <img src="https://img.shields.io/badge/X-0B0614?style=flat-square" alt="X" /></a>
+<a href="https://linkedin.com/in/xenzite"><img height="14" src="https://api.iconify.design/mdi/linkedin.svg?color=%23C4B5FD" alt="" /> <img src="https://img.shields.io/badge/LinkedIn-0B0614?style=flat-square" alt="LinkedIn" /></a>
+<a href="https://twitter.com/xenzite"><img height="14" src="https://api.iconify.design/ri/twitter-x-fill.svg?color=%23C4B5FD" alt="" /> <img src="https://img.shields.io/badge/X-0B0614?style=flat-square" alt="X" /></a>
 [![Instagram](https://img.shields.io/badge/Instagram-0B0614?style=flat-square&logo=instagram&logoColor=C4B5FD)](https://instagram.com/xenzite)
 [![Facebook](https://img.shields.io/badge/Facebook-0B0614?style=flat-square&logo=facebook&logoColor=C4B5FD)](https://facebook.com/xenzite)
 [![YouTube](https://img.shields.io/badge/YouTube-0B0614?style=flat-square&logo=youtube&logoColor=C4B5FD)](https://youtube.com/@xenzite)

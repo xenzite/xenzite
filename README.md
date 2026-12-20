@@ -154,7 +154,7 @@ As a hobby, I build small web projects and experiments, exploring frontend, back
 
 <div align="center">
 
-</div>  ---  ## Copyright  <div align="center">  © 2026 **Manjorul Islam Rifat (Xenzite)**. All rights reserved.  The design and content of this profile are the intellectual property of Xenzite. Please do not copy or reuse without permission.
+</div>  ---  <h2>Copyright</h2>  <div align="center">  © 2026 <strong>Manjorul Islam Rifat (Xenzite)</strong>. All rights reserved.  The design and content of this profile are the intellectual property of Xenzite. Please do not copy or reuse without permission.
 
 *Turning wild ideas into code — one commit at a time.*
 

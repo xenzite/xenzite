@@ -118,7 +118,7 @@ As a hobby, I build small web projects and experiments, exploring frontend, back
 
 
 
-<a href="https://facebook.com/xenzite"><img height="15" src="https://img.shields.io/badge/Facebook-0B0614?style=flat-square&logo=facebook&logoColor=C4B5FD" alt="Facebook" /></a>
+<a href="https://facebook.com/xenzites"><img height="15" src="https://img.shields.io/badge/Facebook-0B0614?style=flat-square&logo=facebook&logoColor=C4B5FD" alt="Facebook" /></a>
 <a href="https://youtube.com/@xenzite"><img height="15" src="https://img.shields.io/badge/YouTube-0B0614?style=flat-square&logo=youtube&logoColor=C4B5FD" alt="YouTube" /></a>
 <a href="https://discord.gg/PkzBQyZPhY"><img height="15" src="https://img.shields.io/badge/Discord-0B0614?style=flat-square&logo=discord&logoColor=C4B5FD" alt="Discord" /></a>
 <a href="https://t.me/xenzite"><img height="15" src="https://img.shields.io/badge/Telegram-0B0614?style=flat-square&logo=telegram&logoColor=C4B5FD" alt="Telegram" /></a> <a href="https://dev.to/xenzite"><img height="15" src="https://img.shields.io/badge/Dev.to-0B0614?style=flat-square&logo=devdotto&logoColor=C4B5FD" alt="Dev.to profile" /></a>

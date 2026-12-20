@@ -116,15 +116,15 @@ As a hobby, I build small web projects and experiments, exploring frontend, back
 
 <div align="center">
 
-<img height="14" src="https://api.iconify.design/mdi/linkedin.svg?color=%23C4B5FD" alt="" /> [![LinkedIn](https://img.shields.io/badge/LinkedIn-0B0614?style=flat-square)](https://linkedin.com/in/xenzite)
-<img height="14" src="https://api.iconify.design/ri/twitter-x-fill.svg?color=%23C4B5FD" alt="" /> [![X / Twitter](https://img.shields.io/badge/X_%2F_Twitter-0B0614?style=flat-square)](https://twitter.com/xenzite)
+<!-- -->
+<!-- -->
 [![Instagram](https://img.shields.io/badge/Instagram-0B0614?style=flat-square&logo=instagram&logoColor=C4B5FD)](https://instagram.com/xenzite)
 [![Facebook](https://img.shields.io/badge/Facebook-0B0614?style=flat-square&logo=facebook&logoColor=C4B5FD)](https://facebook.com/xenzite)
 [![YouTube](https://img.shields.io/badge/YouTube-0B0614?style=flat-square&logo=youtube&logoColor=C4B5FD)](https://youtube.com/@xenzite)
 [![Discord](https://img.shields.io/badge/Discord-0B0614?style=flat-square&logo=discord&logoColor=C4B5FD)](https://discord.com/users/xenzite)
 [![Telegram](https://img.shields.io/badge/Telegram-0B0614?style=flat-square&logo=telegram&logoColor=C4B5FD)](https://t.me/xenzite)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-0B0614?style=flat-square&logo=whatsapp&logoColor=C4B5FD)](https://wa.me/xenzite)
-[![Medium](https://img.shields.io/badge/Medium-0B0614?style=flat-square&logo=medium&logoColor=C4B5FD)](https://medium.com/@xenzite)
+<!-- -->
+<!-- -->
 [![Dev.to](https://img.shields.io/badge/Dev.to-0B0614?style=flat-square&logo=devdotto&logoColor=C4B5FD)](https://dev.to/xenzite)
 
 </div>

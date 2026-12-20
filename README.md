@@ -14,7 +14,6 @@
 
 
 [![Email](https://img.shields.io/badge/EMAIL-xenzite%40outlook.com-6D28D9?style=flat-square&labelColor=0B0614)](mailto:xenzite@outlook.com)
-[![Sponsor](https://img.shields.io/badge/SPONSOR-Support-6D28D9?style=flat-square&labelColor=0B0614&logo=githubsponsors&logoColor=EDE9FE)](https://github.com/sponsors/xenzite)
 [![Profile Views](https://komarev.com/ghpvc/?username=xenzite&label=PROFILE%20VIEWS&color=6D28D9&style=flat-square)](https://github.com/xenzite)
 
 </div>
@@ -100,11 +99,11 @@ As a hobby, I build small web projects and experiments, exploring frontend, back
 ![Supabase](https://img.shields.io/badge/Supabase-120826?style=flat-square&logo=supabase&logoColor=C4B5FD)
 ![Git](https://img.shields.io/badge/Git-120826?style=flat-square&logo=git&logoColor=C4B5FD)
 ![Docker](https://img.shields.io/badge/Docker-120826?style=flat-square&logo=docker&logoColor=C4B5FD)
-<img height="14" src="https://api.iconify.design/fa6-brands/aws.svg?color=%23C4B5FD" alt="" /> <img src="https://img.shields.io/badge/AWS-120826?style=flat-square" alt="AWS" />
+<img src="https://img.shields.io/badge/AWS-120826?style=flat-square" alt="AWS" />
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-120826?style=flat-square&logo=googlecloud&logoColor=C4B5FD)
-<img height="14" src="https://api.iconify.design/mdi/microsoft-azure.svg?color=%23C4B5FD" alt="" /> <img src="https://img.shields.io/badge/Azure-120826?style=flat-square" alt="Azure" />
+ <img src="https://img.shields.io/badge/Azure-120826?style=flat-square" alt="Azure" />
 ![Linux](https://img.shields.io/badge/Linux-120826?style=flat-square&logo=linux&logoColor=C4B5FD)
-<img height="14" src="https://api.iconify.design/mdi/microsoft-visual-studio-code.svg?color=%23C4B5FD" alt="" /> <img src="https://img.shields.io/badge/VS_Code-120826?style=flat-square" alt="VS Code" />
+ <img src="https://img.shields.io/badge/VS_Code-120826?style=flat-square" alt="VS Code" />
 ![Figma](https://img.shields.io/badge/Figma-120826?style=flat-square&logo=figma&logoColor=C4B5FD)
 ![Postman](https://img.shields.io/badge/Postman-120826?style=flat-square&logo=postman&logoColor=C4B5FD)
 
@@ -131,11 +130,11 @@ As a hobby, I build small web projects and experiments, exploring frontend, back
 
 ---
 
-## Recognition & Activity
+## GitHub Activity
 
 <div align="center">
 
-<!-- Trophies hidden [![Trophies](https://trophygithubreadmelang.cybee.dpdns.org/?username=xenzite&theme=onedark&no-frame=true&no-bg=true&column=4&margin-w=15&margin-h=15)](https://github.com/ryo-ma/github-profile-trophy) -->
+<!-- Trophies hidden [![Trophies](https://trophygithubreadmelang.cybee.dpdns.org/?username=xenzite&theme=onedark&no-frame=true&no-bg=true&column=4&margin-w=15&margin-h=15)](https://github.com/ryo-ma/github-profile-trophy) 
 
 <img height="180" src="https://github-readme-stats.vercel.app/api?username=xenzite&show_icons=true&bg_color=00000000&title_color=7C3AED&text_color=8B5CF6&icon_color=7C3AED&hide_border=true" alt="GitHub Stats" />
 <img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=xenzite&background=00000000&border=00000000&hide_border=true&stroke=8B5CF6&ring=7C3AED&fire=C9A86A&currStreakLabel=7C3AED&currStreakNum=8B5CF6&sideLabels=7C3AED&sideNums=8B5CF6&dates=8B5CF6" alt="GitHub Streak" />
@@ -158,6 +157,6 @@ As a hobby, I build small web projects and experiments, exploring frontend, back
 
 *Turning wild ideas into code — one commit at a time.*
 
-<!-- Xenzite -->
+<!-- Xenzite 
 
 </div>

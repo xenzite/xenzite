@@ -7,7 +7,13 @@
 </a>
 
 <p>
-  <a href="https://github.com/xenzite"><img src="https://img.shields.io/github/followers/xenzite?label=Follow&style=for-the-badge&logo=github&color=238636" alt="GitHub followers" /></a>
+  <a href="https://github.com/xenzite?tab=followers">
+    <img height="46" src="https://img.shields.io/badge/%E2%AD%90_Follow_Me_on_GitHub-2EA043?style=for-the-badge&logo=github&logoColor=white&labelColor=238636" alt="Follow me on GitHub" />
+  </a>
+</p>
+
+<p>
+  <a href="https://github.com/xenzite?tab=followers"><img src="https://img.shields.io/github/followers/xenzite?label=Followers&style=for-the-badge&logo=github&color=238636" alt="GitHub followers" /></a>
   <a href="mailto:xenzite@outlook.com"><img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="Email" /></a>
   <img src="https://komarev.com/ghpvc/?username=xenzite&label=Profile%20views&color=2EA043&style=for-the-badge" alt="Profile views" />
 </p>

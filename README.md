@@ -161,3 +161,6 @@ As a hobby, I build small web projects and experiments, exploring frontend, back
 <!-- Xenzite 
 
 </div>
+## Mendserp
+
+**[Mendserp](https://github.com/xenzite/mendserp)** — SEO audit that fixes itself, for every AI coding agent and every search engine. Free, open-source, no API key.
